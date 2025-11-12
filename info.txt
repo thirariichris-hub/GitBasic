@@ -1,0 +1,10 @@
+ This is a basic understanding of git work flow
+ Outline the steps on git workflow:
+ 1. create a local repository/ folder is project folder on local project
+ 2. create some files and populate
+ 3. initialize git on the local pc 
+ 4. run git add. or git add specific. files
+ 5. commit my changes to git, snapshot of the current work 
+ 6. create an empty git repository on github
+ 7. link the remote repository to my local pc
+ 8. to push to github
